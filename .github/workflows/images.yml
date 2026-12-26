@@ -45,7 +45,6 @@ jobs:
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v4.4.1
         with:
-          install: true
           version: latest
 
       # https://github.com/marketplace/actions/build-and-push-docker-images
@@ -135,7 +134,6 @@ jobs:
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v4.4.1
         with:
-          install: true
           version: latest
 
       # https://github.com/marketplace/actions/docker-login
