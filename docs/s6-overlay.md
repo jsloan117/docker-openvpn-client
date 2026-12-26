@@ -99,7 +99,7 @@ Create an empty file named after your service in the `user` bundle directory. Th
 ??? example "user bundle"
 
     ```bash
-    /etc/s6-overlay/s6-rc.d/user/contents.d/my_service_name
+    /etc/s6-overlay/user-bundles.d/user/contents.d/my_service_name
     ```
 
 ### dependencies
