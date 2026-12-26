@@ -95,6 +95,7 @@ There are more environment variables for s6 and information on them can be found
 | Variable                           | Description                                                                                                | Default |
 | ---------------------------------- | ---------------------------------------------------------------------------------------------------------- | ------- |
 | `S6_CMD_WAIT_FOR_SERVICES_MAXTIME` | Global timeout value in milliseconds for all services. You can disable it by setting this variable to `0`. | `60000` |
+| `S6_BEHAVIOUR_IF_STAGE2_FAILS`     | Stops the container if the stage 2 hook or service startup fails.                                          | `2`     |
 
 ## Custom scripts
 
